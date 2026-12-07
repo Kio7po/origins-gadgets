@@ -1,0 +1,43 @@
+{
+	"type": "apoli:invulnerability",
+	"hidden": true,
+	"damage_condition": {
+		"type": "apoli:type",
+		"damage_type": "origins:hurt_by_water"
+	},
+	"condition": {
+		"type": "apoli:all_of",
+		"conditions": [
+			{
+				"type": "apoli:in_rain"
+			},
+			{
+				"type": "apoli:fluid_height",
+				"fluid": "minecraft:water",
+				"comparison": "<=",
+				"compare_to": 0.0
+			},
+			{
+				"type": "apoli:any_of",
+				"conditions": [
+					{
+						"type": "apoli:equipped_item",
+						"equipment_slot": "mainhand",
+						"item_condition": {
+							"type": "apoli:ingredient",
+							"ingredient": { "item": "origins_gadgets:parasol" }
+						}
+					},
+					{
+						"type": "apoli:equipped_item",
+						"equipment_slot": "offhand",
+						"item_condition": {
+							"type": "apoli:ingredient",
+							"ingredient": { "item": "origins_gadgets:parasol" }
+						}
+					}
+				]
+			}
+		]
+	}
+}

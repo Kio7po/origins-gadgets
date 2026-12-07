@@ -1,0 +1,25 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": { "glass": "origins_gadgets:item/fishbowl_glass", "water": "origins_gadgets:item/fishbowl_water", "particle": "origins_gadgets:item/fishbowl_glass" },
+  "elements": [
+    { "from": [1, 1, 1], "to": [15, 11, 15],
+      "faces": {
+        "down":  { "uv": [0,0,16,16], "texture": "#water" },
+        "up":    { "uv": [0,0,16,16], "texture": "#water" },
+        "north": { "uv": [0,0,16,16], "texture": "#water" },
+        "south": { "uv": [0,0,16,16], "texture": "#water" },
+        "west":  { "uv": [0,0,16,16], "texture": "#water" },
+        "east":  { "uv": [0,0,16,16], "texture": "#water" }
+      } }
+    ,
+    { "from": [0, 0, 0], "to": [16, 16, 16],
+      "faces": {
+        "down":  { "uv": [0,0,16,16], "texture": "#glass" },
+        "up":    { "uv": [0,0,16,16], "texture": "#glass" },
+        "north": { "uv": [0,0,16,16], "texture": "#glass" },
+        "south": { "uv": [0,0,16,16], "texture": "#glass" },
+        "west":  { "uv": [0,0,16,16], "texture": "#glass" },
+        "east":  { "uv": [0,0,16,16], "texture": "#glass" }
+      } }
+  ]
+}

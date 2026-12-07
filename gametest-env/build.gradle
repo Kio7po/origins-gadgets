@@ -1,0 +1,29 @@
+plugins { id 'fabric-loom' version '1.11.8' }
+repositories {
+    maven { url = 'https://maven.fabricmc.net/' }
+    exclusiveContent { forRepository { maven { url = 'https://api.modrinth.com/maven' } } ; filter { includeGroup 'maven.modrinth' } }
+    mavenCentral()
+}
+dependencies {
+    minecraft "com.mojang:minecraft:1.21.1"
+    mappings "net.fabricmc:yarn:1.21.1+build.3:v2"
+    modImplementation "net.fabricmc:fabric-loader:0.16.14"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:0.116.19+1.21.1"
+    modImplementation "maven.modrinth:origins:1.13.0-pre.4+mc.1.21.1"
+    localRuntime "org.jetbrains:annotations:26.0.2"
+    fileTree(dir: 'libs', include: '*.jar').each { f -> modLocalRuntime files(f) }
+    fileTree(dir: 'mymod', include: '*.jar').each { f -> modImplementation files(f) }
+}
+
+loom {
+    runs {
+        gametest {
+            server()
+            name "GameTest"
+            vmArg "-Dfabric-api.gametest"
+            vmArg "-Dfabric-api.gametest.report-file=${project.layout.buildDirectory.get().asFile}/gametest.xml"
+            runDir "build/gametest"
+            source sourceSets.main
+        }
+    }
+}

@@ -1,0 +1,9 @@
+.gradle/
+build/
+run/
+*.class
+gametest-env/.gradle/
+gametest-env/build/
+gametest-env/libs/
+gametest-env/mymod/
+gametest-env/run/

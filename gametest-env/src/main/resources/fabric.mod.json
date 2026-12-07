@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1, "id": "ogtest", "version": "1.0.0", "name": "OG test", "environment": "*",
+  "entrypoints": { "fabric-gametest": ["gt.Tests"] },
+  "depends": { "origins_gadgets": "*", "fabric-api": "*" }
+}
