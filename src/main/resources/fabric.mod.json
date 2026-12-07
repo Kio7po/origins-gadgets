@@ -4,11 +4,22 @@
   "version": "${version}",
   "name": "Origins Gadgets",
   "description": "Items that interact with Origins powers: a fishbowl helmet for merlings, a parasol against rain damage and sunscreen against sunlight.",
-  "authors": ["Origins Gadgets contributors"],
+  "authors": [
+    "Origins Gadgets contributors"
+  ],
   "license": "MIT",
   "environment": "*",
-  "entrypoints": { "main": ["dev.originsgadgets.OriginsGadgets"] },
-  "mixins": ["origins_gadgets.mixins.json"],
+  "entrypoints": {
+    "main": [
+      "dev.originsgadgets.OriginsGadgets"
+    ],
+    "client": [
+      "dev.originsgadgets.client.OriginsGadgetsClient"
+    ]
+  },
+  "mixins": [
+    "origins_gadgets.mixins.json"
+  ],
   "depends": {
     "fabricloader": ">=0.16.5",
     "minecraft": "~1.21.1",

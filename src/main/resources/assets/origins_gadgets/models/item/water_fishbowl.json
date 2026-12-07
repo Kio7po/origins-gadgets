@@ -1,8 +1,8 @@
 {
   "textures": {
-    "glass": "origins_gadgets:item/fishbowl_glass",
-    "water": "origins_gadgets:item/fishbowl_water",
-    "particle": "origins_gadgets:item/fishbowl_glass"
+    "glass": "minecraft:block/glass",
+    "water": "minecraft:block/water_still",
+    "particle": "minecraft:block/glass"
   },
   "elements": [
     {
@@ -24,7 +24,8 @@
             16,
             16
           ],
-          "texture": "#water"
+          "texture": "#water",
+          "tintindex": 0
         },
         "up": {
           "uv": [
@@ -33,7 +34,8 @@
             16,
             16
           ],
-          "texture": "#water"
+          "texture": "#water",
+          "tintindex": 0
         },
         "north": {
           "uv": [
@@ -42,7 +44,8 @@
             16,
             16
           ],
-          "texture": "#water"
+          "texture": "#water",
+          "tintindex": 0
         },
         "south": {
           "uv": [
@@ -51,7 +54,8 @@
             16,
             16
           ],
-          "texture": "#water"
+          "texture": "#water",
+          "tintindex": 0
         },
         "west": {
           "uv": [
@@ -60,7 +64,8 @@
             16,
             16
           ],
-          "texture": "#water"
+          "texture": "#water",
+          "tintindex": 0
         },
         "east": {
           "uv": [
@@ -69,7 +74,8 @@
             16,
             16
           ],
-          "texture": "#water"
+          "texture": "#water",
+          "tintindex": 0
         }
       }
     },

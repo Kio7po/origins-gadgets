@@ -1,7 +1,7 @@
 {
   "textures": {
-    "glass": "origins_gadgets:item/fishbowl_glass",
-    "particle": "origins_gadgets:item/fishbowl_glass"
+    "glass": "minecraft:block/glass",
+    "particle": "minecraft:block/glass"
   },
   "elements": [
     {
