@@ -31,7 +31,8 @@ import java.util.List;
 /**
  * Held in either hand, with two states: closed (default) and open. Right-click toggles. Only an OPEN umbrella shelters
  * (the {@code origins_gadgets:umbrella_shelter} power checks {@code {open:1b}} in the item's custom data) and wears down
- * (see {@code UmbrellaHandler}). The state lives in the item's {@code minecraft:custom_data} as the byte {@code open}.
+ * (see {@code UmbrellaHandler}). The state lives in the item's {@code minecraft:custom_data} as the byte {@code open}; the
+ * dye colour (from the wool it was crafted with) lives there too, as the string {@code color}.
  */
 public class UmbrellaItem extends Item {
     public static final String OPEN_KEY = "open";
@@ -59,9 +60,9 @@ public class UmbrellaItem extends Item {
     public boolean hurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) {
         double extra = GadgetsConfig.get().umbrellaClosedKnockbackExtra;
         if (extra > 0 && FULL_CHARGE.get() && !isOpen(stack)) {
-            // knockback() halves the velocity the normal hit already gave (0.4) before adding its own strength,
-            // so 0.2 + extra leaves the target moving at 0.4 + extra in total.
-            // same direction as the normal hit's own knockback (away from the attacker), so the two add up
+            // knockback() halves the velocity the normal hit already gave (0.4) before adding its own strength, so
+            // 0.2 + extra leaves the target moving at 0.4 + extra in total. Same direction as the normal hit's own
+            // knockback (away from the attacker), so the two add up.
             target.knockback(0.2 + extra, attacker.getX() - target.getX(), attacker.getZ() - target.getZ());
         }
         FULL_CHARGE.set(false);

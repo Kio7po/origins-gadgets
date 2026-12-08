@@ -36,6 +36,6 @@ public class OriginsGadgetsClient implements ClientModInitializer {
         });
     }
 
-    /** Maximum descent speed (blocks per tick, = 6 blocks/s; earlier tunings: 2 and 4 blocks/s) while gliding with a Slow Fall umbrella. */
+    /** Maximum descent speed (blocks per tick, = 6 blocks/s) while gliding with a Slow Fall umbrella. */
     private static final double MAX_GLIDE_FALL_SPEED = -0.3;
 }

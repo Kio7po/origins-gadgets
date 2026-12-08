@@ -19,7 +19,7 @@ import java.nio.file.Path;
 public final class GadgetsConfig {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
 
-    /** The umbrella loses 1 durability every N ticks while it is actually sheltering the holder from rain. */
+    /** The umbrella loses 1 durability every N ticks while it is actually sheltering the holder from rain or gliding with Slow Fall. */
     public int umbrellaWearIntervalTicks = 40;
     /** Duration of the Sun Protection effect applied by one use of sunscreen, in seconds. */
     public int sunscreenDurationSeconds = 480;
