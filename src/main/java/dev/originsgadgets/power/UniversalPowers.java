@@ -17,7 +17,7 @@ import net.minecraft.world.entity.player.Player;
  */
 public final class UniversalPowers {
     public static final ResourceLocation SOURCE = OriginsGadgets.id("universal");
-    public static final ResourceLocation PARASOL_SHELTER = OriginsGadgets.id("parasol_shelter");
+    public static final ResourceLocation UMBRELLA_SHELTER = OriginsGadgets.id("umbrella_shelter");
 
     private UniversalPowers() {}
 
@@ -33,9 +33,9 @@ public final class UniversalPowers {
 
     public static void grant(Player player) {
         PowerHolderComponent.getOptional(player).ifPresent(component -> {
-            Power power = PowerManager.getNullable(PARASOL_SHELTER);
+            Power power = PowerManager.getNullable(UMBRELLA_SHELTER);
             if (power == null) {
-                OriginsGadgets.LOGGER.warn("Power {} is not loaded (datapack disabled or invalid?); the parasol will not shelter anyone", PARASOL_SHELTER);
+                OriginsGadgets.LOGGER.warn("Power {} is not loaded (datapack disabled or invalid?); the umbrella will not shelter anyone", UMBRELLA_SHELTER);
             } else if (!component.hasPower(power, SOURCE)) {
                 PowerHolderComponent.grantPower(player, power, SOURCE, true);
             }

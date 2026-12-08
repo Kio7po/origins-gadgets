@@ -1,0 +1,7 @@
+{
+  "parent": "origins_gadgets:item/umbrella",
+  "textures": {
+    "top": "origins_gadgets:item/umbrella_top_cyan",
+    "under": "origins_gadgets:item/umbrella_under_cyan"
+  }
+}

@@ -3,11 +3,14 @@
   "item.origins_gadgets.fishbowl": "Casco pecera",
   "item.origins_gadgets.water_fishbowl": "Casco pecera con agua",
   "item.origins_gadgets.water_fishbowl.tooltip": "Mientras lo llevas puesto, tu cabeza cuenta como sumergida.",
-  "item.origins_gadgets.parasol": "Parasol",
-  "item.origins_gadgets.parasol.tooltip": "Sosténlo para protegerte del daño de la lluvia. Se desgasta poco a poco.",
+  "item.origins_gadgets.umbrella": "Paraguas",
+  "item.origins_gadgets.umbrella.tooltip": "Clic derecho para abrirlo o cerrarlo. Solo abierto protege del daño de la lluvia, y se desgasta poco a poco.",
   "item.origins_gadgets.sunscreen": "Protector solar",
   "item.origins_gadgets.sunscreen.tooltip": "Protege de quemarte con la luz del sol durante un tiempo.",
   "item.origins_gadgets.sunscreen.uses_left": "Usos restantes: %s",
   "item.origins_gadgets.sunscreen.already_protected": "Ya estás protegido del sol",
-  "effect.origins_gadgets.sun_protection": "Protección solar"
+  "effect.origins_gadgets.sun_protection": "Protección solar",
+  "item.origins_gadgets.umbrella.open": "Abierto",
+  "item.origins_gadgets.umbrella.closed": "Cerrado",
+  "enchantment.origins_gadgets.slow_fall": "Caída lenta"
 }

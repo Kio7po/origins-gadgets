@@ -19,10 +19,13 @@ import java.nio.file.Path;
 public final class GadgetsConfig {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
 
-    /** The parasol loses 1 durability every N ticks while it is actually sheltering the holder from rain. */
-    public int parasolWearIntervalTicks = 40;
+    /** The umbrella loses 1 durability every N ticks while it is actually sheltering the holder from rain. */
+    public int umbrellaWearIntervalTicks = 40;
     /** Duration of the Sun Protection effect applied by one use of sunscreen, in seconds. */
-    public int sunscreenDurationSeconds = 300;
+    public int sunscreenDurationSeconds = 480;
+
+    /** Extra knockback, on top of vanilla's normal hit (which pushes the target at 0.4), of a fully charged umbrella hit. 0 disables it. */
+    public double umbrellaClosedKnockbackExtra = 0.27;
 
     private static GadgetsConfig instance = new GadgetsConfig();
 
@@ -42,8 +45,9 @@ public final class GadgetsConfig {
                 OriginsGadgets.LOGGER.error("Could not read {}, using defaults", path, e);
             }
         }
-        instance.parasolWearIntervalTicks = Math.max(1, instance.parasolWearIntervalTicks);
+        instance.umbrellaWearIntervalTicks = Math.max(1, instance.umbrellaWearIntervalTicks);
         instance.sunscreenDurationSeconds = Math.max(1, instance.sunscreenDurationSeconds);
+        instance.umbrellaClosedKnockbackExtra = Math.max(0.0, instance.umbrellaClosedKnockbackExtra);
         try (Writer writer = Files.newBufferedWriter(path)) {
             GSON.toJson(instance, writer);
         } catch (IOException e) {

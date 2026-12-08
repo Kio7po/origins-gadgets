@@ -3,11 +3,14 @@
   "item.origins_gadgets.fishbowl": "Fishbowl Helmet",
   "item.origins_gadgets.water_fishbowl": "Water-filled Fishbowl Helmet",
   "item.origins_gadgets.water_fishbowl.tooltip": "Your head counts as underwater while worn.",
-  "item.origins_gadgets.parasol": "Parasol",
-  "item.origins_gadgets.parasol.tooltip": "Hold it to be sheltered from rain damage. Wears down slowly.",
+  "item.origins_gadgets.umbrella": "Umbrella",
+  "item.origins_gadgets.umbrella.tooltip": "Right-click to open or close it. Only open does it shelter from rain damage, and it wears down slowly.",
   "item.origins_gadgets.sunscreen": "Sunscreen",
   "item.origins_gadgets.sunscreen.tooltip": "Protects against sunlight burning for a while.",
   "item.origins_gadgets.sunscreen.uses_left": "Uses left: %s",
   "item.origins_gadgets.sunscreen.already_protected": "You are already protected from the sun",
-  "effect.origins_gadgets.sun_protection": "Sun Protection"
+  "effect.origins_gadgets.sun_protection": "Sun Protection",
+  "item.origins_gadgets.umbrella.open": "Open",
+  "item.origins_gadgets.umbrella.closed": "Closed",
+  "enchantment.origins_gadgets.slow_fall": "Slow Fall"
 }

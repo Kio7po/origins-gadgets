@@ -28,12 +28,12 @@ import net.minecraft.world.level.gameevent.GameEvent;
 public final class ModItems {
     /** Fragile on purpose: roughly a leather helmet's worth of hits is far too much for a glass bowl. */
     public static final int FISHBOWL_DURABILITY = 12;
-    public static final int PARASOL_DURABILITY = 400;
+    public static final int UMBRELLA_DURABILITY = 400;
     public static final int SUNSCREEN_USES = 3;
 
     public static Item FISHBOWL;
     public static Item WATER_FISHBOWL;
-    public static Item PARASOL;
+    public static Item UMBRELLA;
     public static Item SUNSCREEN;
 
     private ModItems() {}
@@ -45,16 +45,21 @@ public final class ModItems {
     public static void register() {
         FISHBOWL = register("fishbowl", new FishbowlItem(new Item.Properties().durability(FISHBOWL_DURABILITY)));
         WATER_FISHBOWL = register("water_fishbowl", new WaterFishbowlItem(new Item.Properties().durability(FISHBOWL_DURABILITY)));
-        PARASOL = register("parasol", new ParasolItem(new Item.Properties().durability(PARASOL_DURABILITY)));
+        UMBRELLA = register("umbrella", new UmbrellaItem(new Item.Properties().durability(UMBRELLA_DURABILITY)
+                // same melee stats as a wooden sword: 4 damage (1 base + 3), attack speed 1.6
+                .attributes(UmbrellaItem.closedMelee())));
         SUNSCREEN = register("sunscreen", new SunscreenItem(new Item.Properties().durability(SUNSCREEN_USES)));
 
         CreativeModeTab tab = FabricItemGroup.builder()
                 .title(Component.translatable("itemGroup.origins_gadgets"))
-                .icon(() -> new ItemStack(PARASOL))
+                .icon(() -> new ItemStack(UMBRELLA))
                 .displayItems((params, output) -> {
                     output.accept(FISHBOWL);
                     output.accept(WATER_FISHBOWL);
-                    output.accept(PARASOL);
+                    output.accept(UMBRELLA);
+                    for (net.minecraft.world.item.DyeColor dye : net.minecraft.world.item.DyeColor.values()) {
+                        output.accept(UmbrellaItem.colored(dye));
+                    }
                     output.accept(SUNSCREEN);
                 })
                 .build();

@@ -3,7 +3,7 @@
   "id": "origins_gadgets",
   "version": "${version}",
   "name": "Origins Gadgets",
-  "description": "Items that interact with Origins powers: a fishbowl helmet for merlings, a parasol against rain damage and sunscreen against sunlight.",
+  "description": "Items that interact with Origins powers: a fishbowl helmet for merlings, an umbrella against rain damage and sunscreen against sunlight.",
   "authors": [
     "Origins Gadgets contributors"
   ],

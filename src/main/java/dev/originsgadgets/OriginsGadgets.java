@@ -3,7 +3,7 @@ package dev.originsgadgets;
 import dev.originsgadgets.config.GadgetsConfig;
 import dev.originsgadgets.effect.ModEffects;
 import dev.originsgadgets.item.ModItems;
-import dev.originsgadgets.power.ParasolHandler;
+import dev.originsgadgets.power.UmbrellaHandler;
 import dev.originsgadgets.power.UniversalPowers;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.ResourceLocation;
@@ -23,7 +23,7 @@ public class OriginsGadgets implements ModInitializer {
         GadgetsConfig.load();
         ModEffects.register();
         ModItems.register();
-        ParasolHandler.register();
+        UmbrellaHandler.register();
         FishbowlHooks.register();
         UniversalPowers.register();
     }
